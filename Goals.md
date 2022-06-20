@@ -5,16 +5,17 @@
 1. 
 
 ## Sprint Goal July 
-1. Challenge 1 week in RoboCup
+1. ~~Challenge 1 week in RoboCup~~ Cancelled
+2. 
 
 
 ## Sprint Goal June 
 1. Dataset selection.
-    - Blender dataset
-    - Citiscapes dataset
-    - Scannet dataset
+    - :hourglass:  Blender dataset
+    - [x] ~~Citiscapes dataset~~ No camera poses 
+    - [ ] Scannet dataset
 2. Metrics selection.
-    - Entropy, Accuracy 
+    - [ ] Entropy, Accuracy 
     - 
 3. 1 RQ on 1 dataset 
     - Is the idea feasible
@@ -24,3 +25,4 @@
     - Research Question
     - Valid Literature
  
+***
