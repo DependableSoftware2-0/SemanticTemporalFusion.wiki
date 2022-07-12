@@ -5,8 +5,16 @@
 1. 
 
 ## Sprint Goal July 
-1. ~~Challenge 1 week in RoboCup~~ Cancelled
-2. 
+1. Does fusing reduce uncertainty or 
+2. Training
+    - [x] Blender - Train 2nd model 
+    - [ ] simulated city
+    - [ ] scannet
+3. Fusion
+    - [ ] Belief fusion
+    - [ ] Constructive fusion - saving the prior
+    - [ ] Destructive fusion
+    - 
 
 
 ## Sprint Goal June 
@@ -15,7 +23,8 @@
     - [x] ~~Citiscapes dataset~~ No camera poses 
     - [ ] Scannet dataset
 2. Metrics selection.
-    - [ ] Entropy, Accuracy 
+    - [ ] Entropy, 
+    - [x] Accuracy 
     - 
 3. 1 RQ on 1 dataset 
     - Is the idea feasible
